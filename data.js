@@ -1,5 +1,5 @@
 window.CHARACTER_CATALOG = {
-  "generatedAt": "2026-11-28T06:48:11",
+  "generatedAt": "2026-12-03T12:41:52",
   "source": "characters_mine.json",
   "count": 114,
   "characters": [
@@ -4841,6 +4841,11 @@ window.CHARACTER_CATALOG = {
     ]
   },
   "sketches": [
+    {
+      "date": "2026-11-29",
+      "img": "images/sketches/cmx0l485t033xs60ot8lqa4hl.png",
+      "url": "https://ai-battler.com/battle-result/cmx0l485t033xs60ot8lqa4hl"
+    },
     {
       "date": "2026-11-28",
       "img": "images/sketches/cmwzk3hn202mbs60onn8o2dq7.png",
